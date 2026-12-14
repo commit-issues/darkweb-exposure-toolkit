@@ -215,10 +215,13 @@ These tools are used by law enforcement, private investigators, security researc
 |---|---|---|---|---|
 | IntelX (intelx.io) | Law enforcement, Bellingcat, journalists | 10 results/search | Paid | Dark web indexing, full breach records, historical WHOIS |
 | OSINT Industries | 5,000+ law enforcement departments | No | Paid | Real-time social footprint across 1,500+ sources |
+| [UserSearch](https://usersearch.com/) | Intended for professional investigators | Limited username searches | OneQuery included in standard subscription; vetted organisations only | Username, email and phone research across public and premium data in one platform |
 | DeHashed | Security researchers, pentesters | Basic only | Paid | Largest breach database — IP, email, username, address |
 | Snusbase | Developers, researchers | No | Paid | Fast cleartext passwords, hashes, salts, IPs |
 | LeakCheck Pro | OSINT researchers | Limited | Paid | 7B+ records with full credential detail |
 | OSINTLeak Pro | Security teams, law enforcement | Free starter | Paid | Stealer logs, continuous monitoring, dark web forums |
+
+**UserSearch access:** Some username searches work without an account. Full platform access requires an approved professional account (18+), and premium data is paid.
 
 ### Example Use Cases
 
